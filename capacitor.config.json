@@ -1,0 +1,9 @@
+{
+  "appId": "com.ajspacefrontier.game",
+  "appName": "AJ Space Frontier",
+  "webDir": "www",
+  "backgroundColor": "#05070f",
+  "android": {
+    "backgroundColor": "#05070f"
+  }
+}
